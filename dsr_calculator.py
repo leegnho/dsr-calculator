@@ -372,3 +372,9 @@ with st.expander("📋 생애최초 정책 대출 상품 비교"):
 
 *실제 심사는 금융기관별 내부 기준에 따라 다를 수 있습니다.*
     """)
+
+st.divider()
+st.markdown(
+    "<div style='text-align:center; color:gray; font-size:0.85rem;'>Made by <strong>Geunho Lee</strong> aka Jose</div>",
+    unsafe_allow_html=True,
+)
